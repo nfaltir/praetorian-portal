@@ -9,9 +9,12 @@ import { getSessionCookie } from "better-auth/cookies";
 
 const PUBLIC_PATHS = ["/login", "/setup", "/welcome"];
 
+/* Crawler files: exact matches only, so no other path can ride on this exception */
+const CRAWLER_FILES = new Set(["/robots.txt", "/sitemap.xml"]);
+
 export function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;
-  if (PUBLIC_PATHS.some((p) => pathname === p || pathname.startsWith(`${p}/`))) {
+  if (CRAWLER_FILES.has(pathname) || PUBLIC_PATHS.some((p) => pathname === p || pathname.startsWith(`${p}/`))) {
     return NextResponse.next();
   }
   if (!getSessionCookie(request, { cookiePrefix: "portal" })) {
