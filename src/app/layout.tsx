@@ -28,7 +28,9 @@ export const metadata: Metadata = {
     template: `%s | ${site.className} Reunion`,
   },
   description: `Private portal for the ${site.schoolName} ${site.className}.`,
-  /* Private site: keep it out of search engines */
+  metadataBase: new URL("https://www.praetorianz.com"),
+  applicationName: "Praetorianz",
+  /* Deny search engines by default; the public welcome page opts back in */
   robots: { index: false, follow: false, nocache: true },
 };
 

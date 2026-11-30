@@ -8,7 +8,27 @@ import { Footer } from "@/components/shell/Footer";
 import { SnowScene } from "@/components/season/SnowScene";
 import { SEASON } from "@/lib/season";
 
-export const metadata: Metadata = { title: "Welcome" };
+/*
+  The one page search engines may index (the root layout and next.config.ts
+  deny everything else). It always says Class of 2010, so it never
+  reads as the official school site.
+*/
+export const metadata: Metadata = {
+  title: { absolute: "Xavier High School Chuuk, Class of 2010 | Praetorianz" },
+  description:
+    "The Praetorianz, Xavier High School Class of 2010 from Mabuchi, Chuuk. Our class portal for the 2030 reunion: updates, RSVPs, polls and more.",
+  alternates: { canonical: "/welcome" },
+  robots: { index: true, follow: true },
+  openGraph: {
+    type: "website",
+    siteName: "Praetorianz",
+    locale: "en_US",
+    url: "/welcome",
+    title: "Praetorianz | Xavier High School Class of 2010",
+    description: "Our class portal for the 2030 reunion in Chuuk. Classmates only.",
+  },
+  twitter: { card: "summary_large_image" },
+};
 
 /*
   Public landing page for classmates (praetorianz.com sends signed-out
