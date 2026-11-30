@@ -55,7 +55,7 @@ export function NavLinks({
               ].join(" ")}
             >
               {active && <span className="absolute inset-y-1.5 left-0 w-[3px] rounded-r bg-accent" aria-hidden="true" />}
-              <Icon size={18} strokeWidth={1.75} aria-hidden="true" />
+              <Icon size={18} strokeWidth={1.75} aria-hidden="true" style={{ color: `var(--nav-${item.icon})` }} />
               <span className="flex-1">{item.label}</span>
               {badge > 0 && (
                 <span className="figures rounded-full bg-accent px-1.5 py-px text-[11px] font-semibold text-brand-ink">

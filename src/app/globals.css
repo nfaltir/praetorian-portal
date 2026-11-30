@@ -267,4 +267,44 @@ body {
   backdrop-filter: blur(2px);
 }
 
+/* Menu icon colors on the light Christmas menus (3.7:1 or better on white, ivory and the active row) */
+[data-season="christmas"] .bg-brand-ink {
+  --nav-home: #c8102e;
+  --nav-updates: #1d4ed8;
+  --nav-polls: #7c3aed;
+  --nav-classmates: #0f766e;
+  --nav-playlists: #be185d;
+  --nav-games: #c2410c;
+  --nav-contributions: #15803d;
+  --nav-treasury: #a16207;
+  --nav-messages: #0369a1;
+  --nav-settings: #475569;
+  --nav-admin: #4338ca;
+  --nav-events: #0e7490;
+  --nav-gallery: #a21caf;
+}
+
 /* END CHRISTMAS SEASON */
+
+/*
+  Menu icon colors (NavLinks). Each hue matches what the item is: crimson
+  home, blue news, violet voting, teal people, magenta music, orange play,
+  green money, gold treasury, sky mail, slate settings, indigo admin.
+  These pastels are for the dark navy menu (5.6:1 or better); light seasonal
+  menus override them with deep tones inside their season block.
+*/
+.bg-brand-ink {
+  --nav-home: #fb7185;
+  --nav-updates: #93c5fd;
+  --nav-polls: #c4b5fd;
+  --nav-classmates: #5eead4;
+  --nav-playlists: #f9a8d4;
+  --nav-games: #fdba74;
+  --nav-contributions: #86efac;
+  --nav-treasury: #fcd34d;
+  --nav-messages: #7dd3fc;
+  --nav-settings: #cbd5e1;
+  --nav-admin: #a5b4fc;
+  --nav-events: #67e8f9;
+  --nav-gallery: #f0abfc;
+}
